@@ -32,7 +32,6 @@ class Solution:
         for course in prerequisites: 
             preReqs[course[0]] = preReqs.get(course[0], []) + [course[1]]
         
-        print(preReqs)
         #For every course with prereqs, search up the preReqs
         for course in preReqs:
             if DFS(set([course]), course) == False:
