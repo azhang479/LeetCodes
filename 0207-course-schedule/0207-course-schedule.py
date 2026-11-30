@@ -21,10 +21,10 @@ class Solution:
                     continue
                 if course in currVisited:
                     return False
-                currVisited += [course]
+                currVisited.add(course)
                 if DFS(currVisited, course) == False:
                     return False
-                currVisited.pop()
+                currVisited.remove(course)
             #all preReqs of this course have been checked
             checked.add(current)
             return True
@@ -35,7 +35,7 @@ class Solution:
         print(preReqs)
         #For every course with prereqs, search up the preReqs
         for course in preReqs:
-            if DFS([course], course) == False:
+            if DFS(set([course]), course) == False:
                 return False
 
         return True
