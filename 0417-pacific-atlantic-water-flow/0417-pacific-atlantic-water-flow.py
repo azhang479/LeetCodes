@@ -26,7 +26,6 @@ class Solution:
             aVisited.add((len(dp)-1, c-1))
             dp[-1][c-1][1] = True
         
-        print(aVisited)
         #Do all the pacific edges first
         while pQueue:
             r, c = pQueue.popleft()
@@ -48,27 +47,21 @@ class Solution:
         #Do all the atlantic edges 
         while aQueue:
             r, c = aQueue.popleft()
-            print(f"starting from {r}, {c}")
             aVisited.add((r,c))
             for x, y in searchDirections:
                 curr_r = r + x
                 curr_c = c + y
-                print(f"searching {curr_r}, {curr_c}")
                 #Out of bounds
                 if curr_r == -1 or curr_c == -1 or curr_r >= len(dp) or curr_c >= len(dp[0]):
-                    print("out of bounds")
                     continue
                 #already checked
                 if (curr_r, curr_c) in aVisited:
-                    print("already visited")
                     continue
                 #Water can flow from them into us
                 if heights[curr_r][curr_c] >= heights[r][c]:
-                    print(f"setting {curr_r}, {curr_c}")
                     dp[curr_r][curr_c][1] = True
                     aQueue.append([curr_r, curr_c])
         
-        print(dp)
         ret = []
         for r in range(len(dp)):
             for c in range(len(dp[0])):
