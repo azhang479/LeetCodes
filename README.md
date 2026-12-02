@@ -36,6 +36,7 @@
 | [0039-combination-sum](https://github.com/azhang479/LeetCodes/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/azhang479/LeetCodes/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/azhang479/LeetCodes/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/azhang479/LeetCodes/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/azhang479/LeetCodes/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/azhang479/LeetCodes/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/azhang479/LeetCodes/tree/master/0074-search-a-2d-matrix) |
@@ -75,6 +76,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/azhang479/LeetCodes/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/azhang479/LeetCodes/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/azhang479/LeetCodes/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/azhang479/LeetCodes/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/azhang479/LeetCodes/tree/master/0091-decode-ways) |
@@ -131,6 +133,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/azhang479/LeetCodes/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/azhang479/LeetCodes/tree/master/0455-assign-cookies) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/azhang479/LeetCodes/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Quicksort
