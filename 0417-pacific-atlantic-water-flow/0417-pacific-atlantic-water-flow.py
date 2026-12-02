@@ -29,7 +29,6 @@ class Solution:
         #Do all the pacific edges first
         while pQueue:
             r, c = pQueue.popleft()
-            pVisited.add((r,c))
             for x, y in searchDirections:
                 curr_r = r + x
                 curr_c = c + y
@@ -43,11 +42,12 @@ class Solution:
                 if heights[curr_r][curr_c] >= heights[r][c]:
                     dp[curr_r][curr_c][0] = True
                     pQueue.append([curr_r, curr_c])
+                    pVisited.add((curr_r,curr_c))
+
 
         #Do all the atlantic edges 
         while aQueue:
             r, c = aQueue.popleft()
-            aVisited.add((r,c))
             for x, y in searchDirections:
                 curr_r = r + x
                 curr_c = c + y
@@ -61,6 +61,7 @@ class Solution:
                 if heights[curr_r][curr_c] >= heights[r][c]:
                     dp[curr_r][curr_c][1] = True
                     aQueue.append([curr_r, curr_c])
+                    aVisited.add((curr_r,curr_c))
         
         ret = []
         for r in range(len(dp)):
