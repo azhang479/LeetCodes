@@ -49,6 +49,7 @@
 | [0200-number-of-islands](https://github.com/azhang479/LeetCodes/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/azhang479/LeetCodes/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/azhang479/LeetCodes/tree/master/0215-kth-largest-element-in-an-array) |
+| [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/azhang479/LeetCodes/tree/master/0417-pacific-atlantic-water-flow) |
 | [0455-assign-cookies](https://github.com/azhang479/LeetCodes/tree/master/0455-assign-cookies) |
@@ -83,6 +84,7 @@
 | [0091-decode-ways](https://github.com/azhang479/LeetCodes/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/azhang479/LeetCodes/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/azhang479/LeetCodes/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
 | [0746-min-cost-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
@@ -209,6 +211,7 @@
 | [0098-validate-binary-search-tree](https://github.com/azhang479/LeetCodes/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/azhang479/LeetCodes/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/azhang479/LeetCodes/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/azhang479/LeetCodes/tree/master/0875-koko-eating-bananas) |
 ## Binary Lifting
 |  |
@@ -290,4 +293,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
