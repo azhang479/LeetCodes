@@ -19,6 +19,7 @@
 | [0091-decode-ways](https://github.com/azhang479/LeetCodes/tree/master/0091-decode-ways) |
 | [0208-implement-trie-prefix-tree](https://github.com/azhang479/LeetCodes/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/azhang479/LeetCodes/tree/master/0242-valid-anagram) |
+| [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
 ## Sorting
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [0213-house-robber-ii](https://github.com/azhang479/LeetCodes/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
 | [0746-min-cost-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0746-min-cost-climbing-stairs) |
+| [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
 ## Memoization
 |  |
 | ------- |
@@ -284,4 +286,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/azhang479/LeetCodes/tree/master/0207-course-schedule) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
