@@ -14,31 +14,32 @@ class Solution:
 
         if len(nums) == 0:
             return 0
+        #Find next greatest element to replace with in tails or append
+        #l will be the replacement index
+        tails = []
+        for i in range(len(nums)):
+            if len(tails) == 0 or tails[-1] < nums[i]:
+                tails.append(nums[i])
+                continue
 
-        dp = [1]
+            l = 0
+            r = len(tails) - 1
+            while l < r:
+                midpoint = (r - l) // 2 + l
+                if tails[midpoint] == nums[i]:
+                    l = midpoint
+                    break
+                if tails[midpoint] < nums[i]:
+                    l = midpoint + 1
+                elif tails[midpoint] > nums[i]:
+                    r = midpoint
 
-        #For each value
-        for i in range(1, len(nums)):
-            currVal = nums[i]
-            minVal = -float("inf")
-            minIndx = -1
-            maxFound = 0
-            #Find where it goes in the array
-            for j in range(i, -1, -1):
-                if nums[j] == minVal and dp[j] > dp[minIndx]:
-                    minIndx = j
-                    maxFound = dp[j]
-                elif nums[j] < currVal and nums[j] > minVal and dp[j] > maxFound:
-                    minIndx = j
-                    minVal = nums[j]
-                    maxFound = dp[j]
-            #lowest number so far, set to 1
-            if minIndx == -1:
-                dp.append(1)
-            else:
-                dp.append(dp[minIndx] + 1)
-                
-        print(dp)
-        return max(dp)
+
+            tails[l] = nums[i]
+
+        return len(tails)
+                    
+
+
             
 
