@@ -15,6 +15,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/azhang479/LeetCodes/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/azhang479/LeetCodes/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/azhang479/LeetCodes/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/azhang479/LeetCodes/tree/master/0091-decode-ways) |
 | [0208-implement-trie-prefix-tree](https://github.com/azhang479/LeetCodes/tree/master/0208-implement-trie-prefix-tree) |
@@ -126,6 +127,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/azhang479/LeetCodes/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/azhang479/LeetCodes/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/azhang479/LeetCodes/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/azhang479/LeetCodes/tree/master/0496-next-greater-element-i) |
@@ -303,4 +305,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/azhang479/LeetCodes/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
