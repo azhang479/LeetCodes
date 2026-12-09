@@ -7,13 +7,11 @@ class Solution:
         #If added up thats less than 0, impossible?
         #[-2, -2, -2, 3, 3] = 0 -> possible
         #We can keep a counter. If it is possible, then a solution exists and is unique. So, if we keep a running total counter and it reaches below 0, then any of those numbers cannot be the start as those will also reach below 0 at some point. We can reset at that point. We then return the first that does not reach 0 by the end of the array, if possible. If impossible we return -1.
-        delta = []
         total = 0
         running = 0
         indx = 0
         for i in range(len(gas)):
             num = gas[i] - cost[i]
-            delta.append(num)
             total += num
             running += num
             if running < 0:
