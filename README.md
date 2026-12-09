@@ -92,6 +92,7 @@
 | [0213-house-robber-ii](https://github.com/azhang479/LeetCodes/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/azhang479/LeetCodes/tree/master/0338-counting-bits) |
 | [0746-min-cost-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
 ## Memoization
@@ -287,6 +288,7 @@
 | [0190-reverse-bits](https://github.com/azhang479/LeetCodes/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/azhang479/LeetCodes/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/azhang479/LeetCodes/tree/master/0338-counting-bits) |
 ## Counting
 |  |
 | ------- |
