@@ -10,6 +10,7 @@
 | [0169-majority-element](https://github.com/azhang479/LeetCodes/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/azhang479/LeetCodes/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/azhang479/LeetCodes/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/azhang479/LeetCodes/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
@@ -28,6 +29,7 @@
 | [0169-majority-element](https://github.com/azhang479/LeetCodes/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/azhang479/LeetCodes/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/azhang479/LeetCodes/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/azhang479/LeetCodes/tree/master/0455-assign-cookies) |
 | [0853-car-fleet](https://github.com/azhang479/LeetCodes/tree/master/0853-car-fleet) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/azhang479/LeetCodes/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -51,6 +53,7 @@
 | [0200-number-of-islands](https://github.com/azhang479/LeetCodes/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/azhang479/LeetCodes/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/azhang479/LeetCodes/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/azhang479/LeetCodes/tree/master/0417-pacific-atlantic-water-flow) |
@@ -75,6 +78,7 @@
 | [0062-unique-paths](https://github.com/azhang479/LeetCodes/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/azhang479/LeetCodes/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -216,6 +220,7 @@
 | [0098-validate-binary-search-tree](https://github.com/azhang479/LeetCodes/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/azhang479/LeetCodes/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/azhang479/LeetCodes/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0875-koko-eating-bananas](https://github.com/azhang479/LeetCodes/tree/master/0875-koko-eating-bananas) |
 ## Binary Lifting
@@ -281,6 +286,7 @@
 | [0136-single-number](https://github.com/azhang479/LeetCodes/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/azhang479/LeetCodes/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/azhang479/LeetCodes/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
