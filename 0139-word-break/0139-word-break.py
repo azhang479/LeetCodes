@@ -3,6 +3,7 @@ class Solution:
         #start small (single letter), search for words with that substring
         #If any future words contain that substring, we can automatically say they're false
         #Word dict is also only 1000 elements so we could search through wordDict for words in the string, then use that and mark subwords false
+        wordDict = set(wordDict)
         searched = {}
         def Search(s):
             length = 1
