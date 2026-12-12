@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/azhang479/LeetCodes/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/azhang479/LeetCodes/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/azhang479/LeetCodes/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/azhang479/LeetCodes/tree/master/0208-implement-trie-prefix-tree) |
@@ -19,6 +20,7 @@
 | [0020-valid-parentheses](https://github.com/azhang479/LeetCodes/tree/master/0020-valid-parentheses) |
 | [0079-word-search](https://github.com/azhang479/LeetCodes/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/azhang479/LeetCodes/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/azhang479/LeetCodes/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/azhang479/LeetCodes/tree/master/0242-valid-anagram) |
 | [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
@@ -48,6 +50,7 @@
 | [0079-word-search](https://github.com/azhang479/LeetCodes/tree/master/0079-word-search) |
 | [0134-gas-station](https://github.com/azhang479/LeetCodes/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/azhang479/LeetCodes/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/azhang479/LeetCodes/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/azhang479/LeetCodes/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/azhang479/LeetCodes/tree/master/0198-house-robber) |
@@ -89,6 +92,7 @@
 | [0062-unique-paths](https://github.com/azhang479/LeetCodes/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/azhang479/LeetCodes/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/azhang479/LeetCodes/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/azhang479/LeetCodes/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
@@ -100,6 +104,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 ## Linked List
 |  |
 | ------- |
@@ -241,6 +246,7 @@
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/azhang479/LeetCodes/tree/master/0208-implement-trie-prefix-tree) |
 ## DP on Trees
 |  |
@@ -319,4 +325,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/azhang479/LeetCodes/tree/master/0020-valid-parentheses) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/azhang479/LeetCodes/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
