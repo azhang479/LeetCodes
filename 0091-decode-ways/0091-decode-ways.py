@@ -36,7 +36,6 @@ class Solution:
 
 
         for x in range(2, len(s)):
-            print("loop")
             digit = s[x]
             if digit == "0":
                 if (s[x-1] == "1" or s[x-1] == "2"):
