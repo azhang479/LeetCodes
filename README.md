@@ -32,6 +32,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/azhang479/LeetCodes/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/azhang479/LeetCodes/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/azhang479/LeetCodes/tree/master/0268-missing-number) |
+| [0435-non-overlapping-intervals](https://github.com/azhang479/LeetCodes/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/azhang479/LeetCodes/tree/master/0455-assign-cookies) |
 | [0853-car-fleet](https://github.com/azhang479/LeetCodes/tree/master/0853-car-fleet) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/azhang479/LeetCodes/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -61,6 +62,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/azhang479/LeetCodes/tree/master/0417-pacific-atlantic-water-flow) |
+| [0435-non-overlapping-intervals](https://github.com/azhang479/LeetCodes/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/azhang479/LeetCodes/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/azhang479/LeetCodes/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/azhang479/LeetCodes/tree/master/0739-daily-temperatures) |
@@ -98,6 +100,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/azhang479/LeetCodes/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/azhang479/LeetCodes/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/azhang479/LeetCodes/tree/master/0338-counting-bits) |
+| [0435-non-overlapping-intervals](https://github.com/azhang479/LeetCodes/tree/master/0435-non-overlapping-intervals) |
 | [0746-min-cost-climbing-stairs](https://github.com/azhang479/LeetCodes/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/azhang479/LeetCodes/tree/master/1143-longest-common-subsequence) |
 ## Memoization
@@ -155,6 +158,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/azhang479/LeetCodes/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/azhang479/LeetCodes/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/azhang479/LeetCodes/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/azhang479/LeetCodes/tree/master/0455-assign-cookies) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/azhang479/LeetCodes/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Quicksort
