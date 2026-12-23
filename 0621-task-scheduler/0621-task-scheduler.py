@@ -26,5 +26,5 @@ class Solution:
         for i in x:
             if i < 0:
                 runs -= 1
-
+        print(x)
         return runs
