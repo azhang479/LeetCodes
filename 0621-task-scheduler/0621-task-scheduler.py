@@ -11,7 +11,6 @@ class Solution:
         runs = 0
         y = 0
         while nums[0] != 0:
-            print(nums)
             counter = 0
             for i in range(perRun):
                 if not nums:
